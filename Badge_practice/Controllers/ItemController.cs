@@ -39,7 +39,7 @@ namespace Badge_practice.Controllers
         [HttpPut("{id}")]
         public ActionResult update(int id, Person up)
         {
-           _personService.updatePerson(id, up);
+            _personService.updatePerson(id, up);
             return Ok();
         }
 
